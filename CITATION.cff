@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use BioShift, please cite it as below."
+title: "BioShift: population shift, calibration and measurement-error diagnostics for biomedical models"
+type: software
+authors:
+  - family-names: Zuluaga Pineda
+    given-names: Laura
+version: 0.1.0
+license: MIT
+keywords: [biostatistics, distribution shift, calibration, aging clocks, biomarkers]
