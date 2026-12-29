@@ -1,6 +1,6 @@
 [project]
 name = "bioshift"
-version = "0.1.0"
+version = "0.2.0"
 description = "Does a biomedical model still work in a population it was not trained on? Shift, calibration and measurement-error diagnostics."
 readme = "README.md"
 license = "MIT"
