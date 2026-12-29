@@ -30,7 +30,12 @@ requires = ["hatchling>=1.27"]
 build-backend = "hatchling.build"
 
 [dependency-groups]
-dev = ["pytest>=8.3", "pytest-cov>=6.0", "ruff>=0.8"]
+dev = [
+    "matplotlib>=3.11.2",
+    "pytest>=8.3",
+    "pytest-cov>=6.0",
+    "ruff>=0.8",
+]
 
 [tool.pytest.ini_options]
 addopts = "-q --cov=bioshift --cov-report=term-missing"

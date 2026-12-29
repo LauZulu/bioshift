@@ -1,0 +1,372 @@
+{
+  "cohort": {
+    "cycle": "NHANES 2017-2018",
+    "n_source": 1711,
+    "n_target": 1140,
+    "age_range": [
+      20,
+      84
+    ],
+    "median_age_source": 52.0,
+    "median_age_target": 41.0
+  },
+  "shift_weighted": [
+    {
+      "feature": "creatinine",
+      "ks_statistic": 0.179183395929625,
+      "ks_pvalue": NaN,
+      "smd": -0.25012045332566396,
+      "median_source": 76.024,
+      "median_target": 68.95200000000001,
+      "n_source": 1711,
+      "n_target": 1140
+    },
+    {
+      "feature": "mcv",
+      "ks_statistic": 0.15700660361924262,
+      "ks_pvalue": NaN,
+      "smd": -0.3065157649778158,
+      "median_source": 89.8,
+      "median_target": 88.20721838423553,
+      "n_source": 1711,
+      "n_target": 1140
+    },
+    {
+      "feature": "lymphocyte_pct",
+      "ks_statistic": 0.11231121814866785,
+      "ks_pvalue": NaN,
+      "smd": 0.18972767106805719,
+      "median_source": 29.6,
+      "median_target": 31.1,
+      "n_source": 1711,
+      "n_target": 1140
+    },
+    {
+      "feature": "alkaline_phosphatase",
+      "ks_statistic": 0.10662979180621504,
+      "ks_pvalue": NaN,
+      "smd": 0.20195024245581494,
+      "median_source": 72.0,
+      "median_target": 77.0,
+      "n_source": 1711,
+      "n_target": 1140
+    },
+    {
+      "feature": "crp",
+      "ks_statistic": 0.07603818378359051,
+      "ks_pvalue": NaN,
+      "smd": 0.01914438443401021,
+      "median_source": 0.17900000000000002,
+      "median_target": 0.21370020060044895,
+      "n_source": 1711,
+      "n_target": 1140
+    },
+    {
+      "feature": "rdw",
+      "ks_statistic": 0.06177841895278069,
+      "ks_pvalue": NaN,
+      "smd": 0.05715692272566558,
+      "median_source": 13.3,
+      "median_target": 13.4,
+      "n_source": 1711,
+      "n_target": 1140
+    },
+    {
+      "feature": "albumin",
+      "ks_statistic": 0.045743306156052654,
+      "ks_pvalue": NaN,
+      "smd": -0.043560964916292626,
+      "median_source": 41.0,
+      "median_target": 41.0,
+      "n_source": 1711,
+      "n_target": 1140
+    },
+    {
+      "feature": "wbc",
+      "ks_statistic": 0.036428413164529126,
+      "ks_pvalue": NaN,
+      "smd": 0.010819889724041515,
+      "median_source": 7.2,
+      "median_target": 7.2,
+      "n_source": 1711,
+      "n_target": 1140
+    },
+    {
+      "feature": "glucose",
+      "ks_statistic": 0.02191502792011711,
+      "ks_pvalue": NaN,
+      "smd": 0.03628172937385524,
+      "median_source": 5.162078152753109,
+      "median_target": 5.106571936056839,
+      "n_source": 1711,
+      "n_target": 1140
+    }
+  ],
+  "shift_unweighted": [
+    {
+      "feature": "creatinine",
+      "ks_statistic": 0.2200313759266665,
+      "ks_pvalue": 1.714118021300867e-29,
+      "smd": -0.2503927334325736,
+      "median_source": 76.908,
+      "median_target": 67.18400000000001,
+      "n_source": 1711,
+      "n_target": 1140
+    },
+    {
+      "feature": "mcv",
+      "ks_statistic": 0.16226993550503965,
+      "ks_pvalue": 3.2729150338216423e-16,
+      "smd": -0.33840448829759456,
+      "median_source": 90.4,
+      "median_target": 88.6,
+      "n_source": 1711,
+      "n_target": 1140
+    },
+    {
+      "feature": "lymphocyte_pct",
+      "ks_statistic": 0.15115506475129964,
+      "ks_pvalue": 4.0699323382199147e-14,
+      "smd": 0.2804549843552618,
+      "median_source": 28.2,
+      "median_target": 30.9,
+      "n_source": 1711,
+      "n_target": 1140
+    },
+    {
+      "feature": "alkaline_phosphatase",
+      "ks_statistic": 0.08899638048950545,
+      "ks_pvalue": 3.5874831187775626e-05,
+      "smd": 0.1746001895091152,
+      "median_source": 75.0,
+      "median_target": 80.0,
+      "n_source": 1711,
+      "n_target": 1140
+    },
+    {
+      "feature": "rdw",
+      "ks_statistic": 0.04723512463215318,
+      "ks_pvalue": 0.09060812102062386,
+      "smd": -0.05559627952669367,
+      "median_source": 13.5,
+      "median_target": 13.5,
+      "n_source": 1711,
+      "n_target": 1140
+    },
+    {
+      "feature": "glucose",
+      "ks_statistic": 0.046049299168435365,
+      "ks_pvalue": 0.10553994133333708,
+      "smd": 0.0873155228105111,
+      "median_source": 5.217584369449379,
+      "median_target": 5.273090586145649,
+      "n_source": 1711,
+      "n_target": 1140
+    },
+    {
+      "feature": "crp",
+      "ks_statistic": 0.04455227783075455,
+      "ks_pvalue": 0.12729603295269767,
+      "smd": -0.019005650415286297,
+      "median_source": 0.20800000000000002,
+      "median_target": 0.223,
+      "n_source": 1711,
+      "n_target": 1140
+    },
+    {
+      "feature": "wbc",
+      "ks_statistic": 0.041014795902673096,
+      "ks_pvalue": 0.1932104268616965,
+      "smd": -0.06626707555000431,
+      "median_source": 7.3,
+      "median_target": 7.2,
+      "n_source": 1711,
+      "n_target": 1140
+    },
+    {
+      "feature": "albumin",
+      "ks_statistic": 0.022603484163359916,
+      "ks_pvalue": 0.8654201264873588,
+      "smd": 0.0063847212718981805,
+      "median_source": 41.0,
+      "median_target": 41.0,
+      "n_source": 1711,
+      "n_target": 1140
+    }
+  ],
+  "calibration": {
+    "source_unweighted": {
+      "n": 1711,
+      "mean_bias": {
+        "estimate": -0.20438414489295068,
+        "ci_low": -0.5953196499871857,
+        "ci_high": 0.19076627588573894
+      },
+      "slope": {
+        "estimate": 1.084009281880535,
+        "ci_low": 1.0653283021618052,
+        "ci_high": 1.1031811007232784
+      },
+      "spearman_rho": {
+        "estimate": 0.9383286867758096,
+        "ci_low": 0.9300393262192829,
+        "ci_high": 0.9455136160152632
+      }
+    },
+    "source_weighted": {
+      "n": 1711,
+      "mean_bias": {
+        "estimate": -1.8114045745827843,
+        "ci_low": -2.222293630574616,
+        "ci_high": -1.3880732674577376
+      },
+      "slope": {
+        "estimate": 1.0681041653192525,
+        "ci_low": 1.0484200942420916,
+        "ci_high": 1.0885548307291322
+      },
+      "spearman_rho": {
+        "estimate": 0.9376141416895539,
+        "ci_low": 0.9280540459510526,
+        "ci_high": 0.9459154512846554
+      }
+    },
+    "target_unweighted": {
+      "n": 1140,
+      "mean_bias": {
+        "estimate": -1.149462766949281,
+        "ci_low": -1.6333785269106507,
+        "ci_high": -0.6245407931014106
+      },
+      "slope": {
+        "estimate": 1.0584037878601618,
+        "ci_low": 1.0332155828450496,
+        "ci_high": 1.084048731166511
+      },
+      "spearman_rho": {
+        "estimate": 0.9294796802793878,
+        "ci_low": 0.9169772226784512,
+        "ci_high": 0.9394549513998743
+      }
+    },
+    "target_weighted": {
+      "n": 1140,
+      "mean_bias": {
+        "estimate": -1.6490975734470443,
+        "ci_low": -2.1034469386574193,
+        "ci_high": -1.1624405150247437
+      },
+      "slope": {
+        "estimate": 1.0526301893395245,
+        "ci_low": 1.0272813623740624,
+        "ci_high": 1.078095812929081
+      },
+      "spearman_rho": {
+        "estimate": 0.9264167741213468,
+        "ci_low": 0.9127212317241625,
+        "ci_high": 0.9377349259266117
+      }
+    }
+  },
+  "bias_difference_weighted": {
+    "estimate": 0.16230700113573993,
+    "ci_low": -0.4620155640786083,
+    "ci_high": 0.7851112403078966
+  },
+  "bias_difference_unweighted": {
+    "estimate": -0.9450786220563303,
+    "ci_low": -1.587034734542011,
+    "ci_high": -0.3115475353455236
+  },
+  "top_coding": {
+    "n_top_coded_source": 242,
+    "n_top_coded_target": 28,
+    "bias_difference_excluding_top_coded": {
+      "estimate": 0.3950890569548917,
+      "ci_low": -0.23431161230660955,
+      "ci_high": 1.045403237481244
+    },
+    "calibration_source": {
+      "n": 1469,
+      "mean_bias": {
+        "estimate": -2.0984012559829193,
+        "ci_low": -2.517313035592957,
+        "ci_high": -1.6711713019480752
+      },
+      "slope": {
+        "estimate": 1.0491586059516314,
+        "ci_low": 1.0266702483342627,
+        "ci_high": 1.0725503892684107
+      },
+      "spearman_rho": {
+        "estimate": 0.9346661006332171,
+        "ci_low": 0.9241522272491395,
+        "ci_high": 0.9432114005492631
+      }
+    },
+    "calibration_target": {
+      "n": 1112,
+      "mean_bias": {
+        "estimate": -1.7033121990280276,
+        "ci_low": -2.157235229688089,
+        "ci_high": -1.2033167623079828
+      },
+      "slope": {
+        "estimate": 1.0486981504666608,
+        "ci_low": 1.0220905070933033,
+        "ci_high": 1.0767771927115797
+      },
+      "spearman_rho": {
+        "estimate": 0.9219964280357853,
+        "ci_low": 0.9078953105257013,
+        "ci_high": 0.9339059062663045
+      }
+    }
+  },
+  "reweighting": {
+    "effective_sample_size": 689.7612186400294,
+    "n_rows": 1711,
+    "calibration": {
+      "n": 1711,
+      "mean_bias": {
+        "estimate": -2.5583384464854753,
+        "ci_low": -3.1626256806623267,
+        "ci_high": -1.873427381050819
+      },
+      "slope": {
+        "estimate": 1.0490162646320838,
+        "ci_low": 1.021870132915637,
+        "ci_high": 1.076836408467078
+      },
+      "spearman_rho": {
+        "estimate": 0.9215398497372013,
+        "ci_low": 0.9013730083802515,
+        "ci_high": 0.9380792883672661
+      }
+    }
+  },
+  "measurement_error": {
+    "n": 300,
+    "median_width_years": 4.449689666284822,
+    "iqr_years": [
+      4.302820199754416,
+      4.6422625631138
+    ],
+    "analytical_cv": {
+      "albumin": 0.02,
+      "creatinine": 0.03,
+      "glucose": 0.02,
+      "crp": 0.05,
+      "lymphocyte_pct": 0.03,
+      "mcv": 0.01,
+      "rdw": 0.02,
+      "alkaline_phosphatase": 0.03,
+      "wbc": 0.02
+    }
+  },
+  "mean_absolute_acceleration": {
+    "estimate": 5.139865715435181,
+    "ci_low": 4.824686866419374,
+    "ci_high": 5.500012385364443
+  }
+}
