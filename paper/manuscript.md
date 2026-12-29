@@ -30,7 +30,7 @@ Here we combine these two points. We ask whether PhenoAge's calibration differs 
 
 ### 2.1 Data
 
-We used NHANES 2017-2018, the most recent cycle with the complete set of PhenoAge inputs released as public-use files requiring no credentials. We merged the demographic file with the standard biochemistry profile, the high-sensitivity CRP file and the complete blood count, and retained participants aged 20 to 84 with all ten clock inputs present, a positive CRP value and a positive examination weight. This gave 1,711 non-Hispanic white adults (`RIDRETH3` = 3), the group corresponding to PhenoAge's derivation sample, which we call the source, and 1,140 Hispanic adults (`RIDRETH3` ∈ {1, 2}), which we call the target. Weighted median age was 52 years in the source and 41 in the target.
+We used NHANES 2017-2018, the most recent cycle with the complete set of PhenoAge inputs released as public-use files requiring no credentials. We merged the demographic file with the standard biochemistry profile, the high-sensitivity CRP file and the complete blood count, and retained participants aged 20 to 84 with all ten clock inputs present, a positive CRP value and a positive examination weight. This gave 1,711 non-Hispanic white adults (`RIDRETH3` = 3), the group corresponding to PhenoAge's derivation sample, which we call the source, and 1,140 Hispanic adults (`RIDRETH3` 1 or 2), which we call the target. Weighted median age was 52 years in the source and 41 in the target.
 
 Biomarkers were converted from the clinical units NHANES reports to the SI units of the original publication: albumin g/dL to g/L, creatinine mg/dL to µmol/L, glucose mg/dL to mmol/L and CRP mg/L to mg/dL.
 
@@ -150,5 +150,7 @@ This work generalises methods developed for an MSc thesis in the BIOMAC group at
 [6] Kish L. *Survey Sampling*. Wiley, 1965.
 
 ---
+
+![Figure 1](figure1.png)
 
 **Figure 1.** (A) Standardised mean difference per biomarker, target minus source, weighted; dotted lines mark ±0.2. (B) PhenoAge against chronological age in both populations, with the identity line; the vertical edge at 80 is NHANES age top-coding. (C) Mean bias with 95% bootstrap intervals, unweighted and weighted, by population. The between-group gap visible on the left is absent on the right.
